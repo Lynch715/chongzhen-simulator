@@ -1,0 +1,64 @@
+{
+  "id": "jingying",
+  "title": "京营鼓噪",
+  "subtitle": "兵部急报",
+  "text": "京营兵丁久不得饷，聚于长安门外鼓噪。",
+  "priority": 13,
+  "monthly": {
+    "chance": 0.08,
+    "before": {
+      "statLt": {
+        "taicang": 10
+      }
+    },
+    "after": {
+      "not": {
+        "fired": "jy"
+      }
+    }
+  },
+  "options": [
+    {
+      "title": "发内帑三十万两",
+      "summary": "内帑 −30万两",
+      "effects": [
+        {
+          "add": {
+            "neitang": -30
+          }
+        },
+        {
+          "markFired": "jy"
+        }
+      ]
+    },
+    {
+      "title": "斩首恶示众",
+      "summary": "京营士气 −0.3，稳定 −2",
+      "effects": [
+        {
+          "army": {
+            "select": {
+              "name": "京营",
+              "side": "ming"
+            },
+            "add": {
+              "mor": -0.3
+            },
+            "min": {
+              "mor": 0.1
+            }
+          }
+        },
+        {
+          "add": {
+            "wending": -2
+          }
+        },
+        {
+          "markFired": "jy"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "jail",
+  "title": "督师下狱否",
+  "subtitle": "流言四起",
+  "text": "后金兵薄城下，京中流言袁崇焕引敌胁和，又有被俘太监自虏营逃归，言亲闻其事。言官交章请诛。",
+  "priority": 9,
+  "when": {
+    "all": [
+      {
+        "enemyNear": {
+          "city": "jingshi",
+          "side": "jin",
+          "radius": 4
+        }
+      },
+      {
+        "dateGte": "1629-10-01"
+      },
+      {
+        "generalActive": "yuanchonghuan"
+      },
+      {
+        "flag": "pingliao"
+      }
+    ]
+  },
+  "options": [
+    {
+      "title": "逮袁崇焕下诏狱",
+      "summary": "袁崇焕身死；关宁军士气崩溃，祖大寿部恐东走；稳定 +3",
+      "militarySummary": "袁崇焕解职下狱；问罪无实据时，旧部士气和清议下降；稳定 +3",
+      "militaryEffects": [
+        {"officerOrder": {"general": "yuanchonghuan", "action": "jail"}},
+        {"add": {"wending": 3}}
+      ],
+      "effects": [
+        {
+          "army": {
+            "select": {
+              "general": "yuanchonghuan"
+            },
+            "set": {
+              "gen": null,
+              "mor": 0.15
+            }
+          }
+        },
+        {
+          "killGeneral": "yuanchonghuan"
+        },
+        {
+          "army": {
+            "select": {
+              "general": "zudashou"
+            },
+            "set": {
+              "mor": 0.2
+            },
+            "moveTo": "jinzhou"
+          }
+        },
+        {
+          "add": {
+            "wending": 3
+          }
+        },
+        {
+          "log": {
+            "text": "袁崇焕下狱，后磔于西市。关宁军军心大乱。",
+            "color": "w"
+          }
+        }
+      ]
+    },
+    {
+      "title": "朕信督师，流言止于智者",
+      "summary": "稳定 −6，威望 −2",
+      "effects": [
+        {
+          "add": {
+            "wending": -6,
+            "weiwang": -2
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cannon",
+  "title": "红夷大炮",
+  "subtitle": "崇祯三年 · 徐光启奏",
+  "text": "礼部侍郎徐光启请募澳门葡人铳师，仿铸西洋大炮，教练火器营。宁远之捷，即赖此物。",
+  "priority": 10,
+  "when": {
+    "dateGte": "1630-04-01"
+  },
+  "options": [
+    {
+      "title": "拨银三十万两铸炮",
+      "summary": "太仓 −30万两；山海、宁远、锦州、京师城防 +1；诸军精良 +0.04",
+      "effects": [
+        {
+          "add": {
+            "taicang": -30
+          }
+        },
+        {
+          "fortify": {
+            "cities": [
+              "shanhai",
+              "ningyuan",
+              "jinzhou",
+              "jingshi"
+            ],
+            "by": 1
+          }
+        },
+        {
+          "army": {
+            "select": {
+              "side": "ming",
+              "all": true
+            },
+            "add": {
+              "q": 0.04
+            },
+            "max": {
+              "q": 1
+            }
+          }
+        },
+        {
+          "log": {
+            "text": "西洋大炮铸成，分发诸镇。",
+            "color": "g"
+          }
+        }
+      ]
+    },
+    {
+      "title": "国用浩繁，暂缓",
+      "summary": "无变化",
+      "effects": []
+    }
+  ]
+}

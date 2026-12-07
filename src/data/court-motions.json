@@ -1,0 +1,11 @@
+{
+  "war":{"name":"主战","votes":{"donglin":1,"oldParty":0,"zhejiang":-1,"neutral":1}},
+  "peace":{"name":"与后金议和","votes":{"donglin":-1,"oldParty":-1,"zhejiang":1,"neutral":0}},
+  "liaoxiang":{"name":"加派辽饷","votes":{"donglin":0,"oldParty":1,"zhejiang":1,"neutral":1}},
+  "jiaoxiang":{"name":"加派剿饷","votes":{"donglin":-1,"oldParty":1,"zhejiang":1,"neutral":1}},
+  "lianxiang":{"name":"加派练饷","votes":{"donglin":-1,"oldParty":1,"zhejiang":1,"neutral":0}},
+  "relay":{"name":"裁撤驿站","votes":{"donglin":-1,"oldParty":-1,"zhejiang":1,"neutral":0}},
+  "relief":{"name":"调兵援救朝鲜","votes":{"donglin":1,"oldParty":0,"zhejiang":-1,"neutral":1}},
+  "discipline":{"name":"问罪将领","votes":{"donglin":-1,"oldParty":1,"zhejiang":1,"neutral":0}},
+  "arms":{"name":"议将领兵权","votes":{"donglin":1,"oldParty":1,"zhejiang":0,"neutral":1}}
+}

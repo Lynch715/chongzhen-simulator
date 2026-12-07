@@ -1,0 +1,41 @@
+{
+  "id": "plague",
+  "title": "京畿大疫",
+  "subtitle": "顺天府奏",
+  "text": "疙瘩瘟自山西传入京畿，十室九空，京营兵丁亦多染疫而死。",
+  "priority": 15,
+  "monthly": {
+    "chance": 0.12,
+    "before": {
+      "dateGte": "1640"
+    }
+  },
+  "options": [
+    {
+      "title": "知道了",
+      "summary": "京师一带部队兵员 −20%，民心 −3",
+      "effects": [
+        {
+          "army": {
+            "select": {
+              "side": "ming",
+              "near": {
+                "city": "jingshi",
+                "radius": 4
+              },
+              "all": true
+            },
+            "multiply": {
+              "sol": 0.8
+            }
+          }
+        },
+        {
+          "add": {
+            "minxin": -3
+          }
+        }
+      ]
+    }
+  ]
+}

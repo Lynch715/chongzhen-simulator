@@ -1,0 +1,27 @@
+{
+  "parties":{"jin":"后金","mongol":"察哈尔","korea":"朝鲜","liu":"流寇"},
+  "peaceTerms":{"silver":"岁币","market":"互市＋岁币"},
+  "actions":{
+    "market":{"name":"开互市","party":"jin"},
+    "exchange":{"name":"交换俘虏","party":"jin"},
+    "refuse":{"name":"拒绝议和","party":"jin"},
+    "killEnvoy":{"name":"处死使者","party":"jin"},
+    "patronage":{"name":"给抚赏银","party":"mongol"},
+    "alliance":{"name":"结盟共守","party":"mongol"},
+    "divideMongol":{"name":"离间后金与蒙古诸部","party":"mongol"},
+    "requestAid":{"name":"请朝鲜援兵","party":"korea"},
+    "ignoreKorea":{"name":"坐视不援","party":"korea"},
+    "pacify":{"name":"招抚","party":"liu"},
+    "divideLiu":{"name":"离间流寇各部","party":"liu"}
+  },
+  "capital":"jingshi",
+  "beyondWall":["ningyuan","jinzhou"],
+  "chaharPosts":["xuanfu","datong"],
+  "koreanAidPost":"shanhai",
+  "koreanLanding":["yizhou","pyongyang"],
+  "jinMuster":"shenyang",
+  "koreanWars":[
+    {"id":"dingmao","name":"丁卯之役","date":"1627-02-01"},
+    {"id":"bingzi","name":"丙子之役","date":"1636-12-01"}
+  ]
+}

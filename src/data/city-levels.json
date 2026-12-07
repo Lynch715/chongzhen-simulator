@@ -1,0 +1,6 @@
+{
+  "xian": {"name":"县","next":"zhou"},
+  "zhou": {"name":"州","next":"fu"},
+  "fu": {"name":"府"},
+  "jing": {"name":"京"}
+}

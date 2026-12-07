@@ -1,0 +1,7 @@
+{
+  "slug": "chongzhen",
+  "buildDir": "dist",
+  "entry": "index.html",
+  "include": ["index.html", "assets/", "fonts/wenkai.woff2", "fonts/OFL.json"],
+  "build": ["pnpm", "build"]
+}

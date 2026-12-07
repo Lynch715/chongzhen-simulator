@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "居庸关",
+        "raid": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.05,
+          40.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "喜峰口",
+        "raid": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4,
+          40.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "大安口",
+        "raid": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9,
+          40.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "张家口",
+        "raid": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9,
+          40.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "杀虎口",
+        "raid": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112,
+          40.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "古北口",
+        "raid": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.15,
+          40.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "山海关",
+        "raid": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.75,
+          40
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "嘉峪关",
+        "raid": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.22,
+          39.83
+        ]
+      }
+    }
+  ]
+}

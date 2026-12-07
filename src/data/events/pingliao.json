@@ -1,0 +1,42 @@
+{
+  "id": "pingliao",
+  "title": "五年之期",
+  "subtitle": "崇祯六年",
+  "text": "当年平台召对，许以五年复辽。如今期限已至。",
+  "priority": 11,
+  "when": {
+    "all": [
+      {
+        "flag": "pingliao"
+      },
+      {
+        "dateGte": "1633-05-01"
+      }
+    ]
+  },
+  "options": [
+    {
+      "title": "……",
+      "summary": "若沈阳未复：威望 −15",
+      "effects": [
+        {
+          "if": {
+            "not": {
+              "cityOwner": {
+                "city": "shenyang",
+                "side": "ming"
+              }
+            }
+          },
+          "then": [
+            {
+              "add": {
+                "weiwang": -15
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

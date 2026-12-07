@@ -1,0 +1,7 @@
+{
+  "canal": ["nanjing", "huaian", "xuzhou", "linqing", "tianjin"],
+  "capital": "jingshi",
+  "seaPort": "tianjin",
+  "depotProvince": "北直隶",
+  "frontierProvinces": ["辽西", "辽东"]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "yuan",
+  "title": "平台召对",
+  "subtitle": "崇祯元年 · 平台",
+  "text": "起复兵部尚书袁崇焕入对。袁崇焕奏称：「计五年，全辽可复。」请给事权、钱粮、器械，臣自当之。",
+  "priority": 3,
+  "when": {
+    "dateGte": "1628-05-01"
+  },
+  "options": [
+    {
+      "title": "授督师蓟辽，赐尚方剑",
+      "summary": "袁崇焕统关宁军，关宁士气大振；须于五年内复辽，否则威望大损",
+      "effects": [
+        {
+          "unlockGeneral": "yuanchonghuan"
+        },
+        {
+          "army": {
+            "select": {
+              "name": "关宁军",
+              "side": "ming"
+            },
+            "set": {
+              "gen": "yuanchonghuan",
+              "mor": 1
+            }
+          }
+        },
+        {
+          "setFlag": "pingliao"
+        },
+        {
+          "officerOrder": {"general": "yuanchonghuan", "action": "sword"}
+        },
+        {
+          "add": {
+            "weiwang": 4
+          }
+        },
+        {
+          "log": {
+            "text": "袁崇焕督师蓟辽，许以五年平辽。",
+            "color": "y"
+          }
+        }
+      ]
+    },
+    {
+      "title": "其言过大，仅授一职",
+      "summary": "袁崇焕入武将名录，不立期限",
+      "effects": [
+        {
+          "unlockGeneral": "yuanchonghuan"
+        }
+      ]
+    }
+  ]
+}

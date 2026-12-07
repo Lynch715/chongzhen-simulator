@@ -1,0 +1,52 @@
+{
+  "id": "wei",
+  "title": "魏阉当诛否",
+  "subtitle": "天启七年八月 · 信王即位",
+  "text": "天启帝驾崩，信王入继大统。司礼监秉笔太监魏忠贤仍掌东厂，「九千岁」生祠遍天下，阉党布满朝堂。陛下初登大宝，内外皆观望。",
+  "priority": 0,
+  "when": {
+    "dayGte": 1
+  },
+  "options": [
+    {
+      "title": "雷霆查办，籍没其家",
+      "summary": "稳定 −6，威望 +12，太仓 +60万两；东林得势",
+      "effects": [
+        {
+          "add": {
+            "wending": -6,
+            "weiwang": 12,
+            "taicang": 60
+          }
+        },
+        {
+          "setFlag": "donglin"
+        },
+        {
+          "log": {
+            "text": "魏忠贤贬凤阳，自缢于阜城。籍没家产充太仓。",
+            "color": "g"
+          }
+        }
+      ]
+    },
+    {
+      "title": "暂且隐忍，徐徐图之",
+      "summary": "稳定 +4，威望 −4；两月后须再议",
+      "effects": [
+        {
+          "add": {
+            "wending": 4,
+            "weiwang": -4
+          }
+        },
+        {
+          "schedule": {
+            "days": 60,
+            "event": "wei2"
+          }
+        }
+      ]
+    }
+  ]
+}

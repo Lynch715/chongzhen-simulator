@@ -1,0 +1,59 @@
+@font-face {
+  font-family: "WenKai Archive";
+  src: url('/fonts/wenkai.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+
+  --font-display: "WenKai Archive", "Kaiti SC", "KaiTi", "Songti SC", serif;
+  --font-heading: "Songti SC", "SimSun", "Noto Serif CJK SC", "WenKai Archive", serif;
+  --font-body: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "WenKai Archive", system-ui, sans-serif;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+
+  --lacquer: #18130f;
+  --panel: #201912;
+  --surface: #2c221a;
+  --raised: #372a1f;
+  --line: #4e3d2e;
+  --line-strong: #70573b;
+  --text: #f0e4ce;
+  --muted: #bca98d;
+  --gold: #e8bd72;
+  --vermilion: #95362b;
+  --vermilion-hover: #ab4235;
+  --vermilion-line: #cb6852;
+  --selected: #49341f;
+  --selected-hover: #58402a;
+  --selected-line: #ad804e;
+  --selected-text: #ffdc98;
+  --positive: #afd18e;
+  --negative: #ff9a83;
+
+  --paper: #f1e5ca;
+  --paper-raised: #fbf1dc;
+  --paper-line: #b29b77;
+  --paper-ink: #39281c;
+  --paper-muted: #735940;
+  --paper-red: #842e25;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-control: 6px;
+  --radius-card: 8px;
+  --radius-scroll: 12px;
+  --control-height: 36px;
+  --control-compact: 32px;
+  --focus-ring: #f1c881;
+}

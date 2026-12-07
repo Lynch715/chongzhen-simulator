@@ -1,0 +1,5 @@
+{
+  "canal":{"name":"疏浚运河","sites":["huaian"],"description":"疏浚淮安段运河，工程完工后记入案卷。"},
+  "frontier":{"name":"修复关宁锦防线","sites":["ningyuan","jinzhou"],"description":"完工后宁远、锦州各增加 40 点城防。"},
+  "capital":{"name":"重修京师外城","sites":["jingshi"],"description":"完工后京师城防 +30、安定 +5。"}
+}

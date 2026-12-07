@@ -1,0 +1,45 @@
+{
+  "id": "yizhan",
+  "title": "裁驿站",
+  "subtitle": "崇祯二年 · 给事中刘懋上疏",
+  "text": "天下驿站冗费甚巨，请裁撤以节饷银，岁可省数十万两。然驿卒多秦晋贫民，一旦失业，恐无所归。",
+  "priority": 6,
+  "when": {
+    "dateGte": "1629-02-01"
+  },
+  "options": [
+    {
+      "title": "准奏，裁撤驿站",
+      "summary": "太仓每月 +3万两，民心 −3；陕北恐生变",
+      "effects": [
+        {
+          "setFlag": "yizhan"
+        },
+        {
+          "add": {
+            "minxin": -3
+          }
+        },
+        {
+          "schedule": {
+            "days": 120,
+            "effects": [
+              {
+                "spawnRebels": {
+                  "sol": 6000,
+                  "lo": 110.18,
+                  "la": 37.75
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "驿站关乎血脉，不裁",
+      "summary": "无变化",
+      "effects": []
+    }
+  ]
+}

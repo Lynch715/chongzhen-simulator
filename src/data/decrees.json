@@ -1,0 +1,7 @@
+[
+  {"id":"liaoxiang","name":"加派辽饷","description":"太仓 +9万两/月，民心 −0.5/月","toggle":true,"income":9,"people":-0.5,"excludes":["juanmian"]},
+  {"id":"juanmian","name":"蠲免钱粮","description":"太仓 −6万两/月，民心 +0.6/月","toggle":true,"income":-6,"people":0.6,"excludes":["liaoxiang"]},
+  {"id":"neitang","name":"发内帑五十万两","description":"内帑转入太仓，稳定 +1","when":{"statGte":{"neitang":50}},"effects":[{"add":{"neitang":-50,"taicang":50,"wending":1}},{"log":{"text":"发内帑五十万两充饷。","color":"y"}}]},
+  {"id":"jingying","name":"整顿京营","description":"太仓 −40万两，京营精良 +0.15（仅一次）","when":{"all":[{"statGte":{"taicang":40}},{"not":{"flag":"jy2"}},{"armyExists":{"name":"京营","side":"ming"}}]},"effects":[{"add":{"taicang":-40}},{"army":{"select":{"name":"京营","side":"ming"},"add":{"q":0.15},"max":{"q":1}}},{"setFlag":"jy2"},{"log":{"text":"整顿京营，汰冒滥，补精壮。","color":"y"}}]},
+  {"id":"zuiji","name":"下罪己诏","description":"威望 −5，民心 +4（每年一次）","when":{"cooldownReady":"zuiji"},"effects":[{"add":{"weiwang":-5,"minxin":4}},{"cooldown":{"id":"zuiji","days":365}},{"log":{"text":"下罪己诏，布告天下。","color":"y"}}]}
+]

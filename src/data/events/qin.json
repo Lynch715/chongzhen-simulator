@@ -1,0 +1,45 @@
+{
+  "id": "qin",
+  "title": "石砫勤王",
+  "subtitle": "京畿告急",
+  "text": "虏骑逼近京师，四方勤王兵陆续抵达。石砫宣抚使秦良玉以家财充饷，率白杆兵星夜北上。",
+  "priority": 8,
+  "when": {
+    "enemyNear": {
+      "city": "jingshi",
+      "side": "jin",
+      "radius": 5
+    }
+  },
+  "options": [
+    {
+      "title": "召见秦良玉，赐诗褒之",
+      "summary": "获得秦良玉与白杆兵八千（保定）",
+      "effects": [
+        {
+          "unlockGeneral": "qinliangyu"
+        },
+        {
+          "spawnArmy": {
+            "own": "ming",
+            "name": "白杆兵",
+            "sol": 8000,
+            "q": 0.85,
+            "lo": 115.47,
+            "la": 38.87,
+            "gen": "qinliangyu",
+            "troop": "pike",
+            "mor": 1,
+            "city": "baoding"
+          }
+        },
+        {
+          "log": {
+            "text": "秦良玉率白杆兵抵保定。",
+            "color": "g"
+          }
+        }
+      ]
+    }
+  ]
+}

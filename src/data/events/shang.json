@@ -1,0 +1,52 @@
+{
+  "id": "shang",
+  "title": "江南商税",
+  "subtitle": "户部议",
+  "text": "有司请于江南重征商税、矿税，以补辽饷之缺。江南士绅多在朝为官，必群起反对。",
+  "priority": 14,
+  "monthly": {
+    "chance": 0.05,
+    "after": {
+      "all": [
+        {
+          "not": {
+            "flag": "shangshui"
+          }
+        },
+        {
+          "not": {
+            "fired": "shang"
+          }
+        }
+      ]
+    }
+  },
+  "options": [
+    {
+      "title": "准征",
+      "summary": "太仓每月 +2万两，稳定 −5",
+      "effects": [
+        {
+          "setFlag": "shangshui"
+        },
+        {
+          "add": {
+            "wending": -5
+          }
+        },
+        {
+          "markFired": "shang"
+        }
+      ]
+    },
+    {
+      "title": "不征",
+      "summary": "无变化",
+      "effects": [
+        {
+          "markFired": "shang"
+        }
+      ]
+    }
+  ]
+}

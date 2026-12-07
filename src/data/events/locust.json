@@ -1,0 +1,35 @@
+{
+  "id": "locust",
+  "title": "蝗灾",
+  "subtitle": "地方奏报",
+  "text": "飞蝗蔽天，所过禾稼一空。",
+  "priority": 12,
+  "monthly": {
+    "chance": 0.08
+  },
+  "options": [
+    {
+      "title": "开仓平粜",
+      "summary": "太仓 −8万两，民心 −1",
+      "effects": [
+        {
+          "add": {
+            "taicang": -8,
+            "minxin": -1
+          }
+        }
+      ]
+    },
+    {
+      "title": "仅令捕蝗",
+      "summary": "民心 −3",
+      "effects": [
+        {
+          "add": {
+            "minxin": -3
+          }
+        }
+      ]
+    }
+  ]
+}

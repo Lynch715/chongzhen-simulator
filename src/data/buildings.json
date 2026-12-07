@@ -1,0 +1,12 @@
+{
+  "walls":{"name":"增修城垣","description":"加固城墙，延缓敌军攻城。"},
+  "towers":{"name":"敌台炮台","description":"提高城防和守城杀伤。","locked":"需要国策「西洋火器」"},
+  "fields":{"name":"屯田","description":"每月增加粮食产量。","anyTag":["frontier","garrison"]},
+  "granary":{"name":"预备仓","description":"扩大粮仓，防止旱蝗灾害造成饥荒。","famineShelter":true},
+  "taxOffice":{"name":"税课司","description":"提高每月税收。","minRank":"zhou"},
+  "canalToll":{"name":"钞关","description":"提高运河沿线城市的税收。","anyTag":["canal"]},
+  "arsenal":{"name":"军器局","description":"降低募兵费用，可募集火器营。","minRank":"fu","locked":"需要国策「整顿军器」","militaryOpen":true},
+  "garrisonOffice":{"name":"卫所整饬","description":"恢复卫所军户，可从军户中募集卫所兵。","anyTag":["garrison"]},
+  "academy":{"name":"书院","description":"改善本地安定，增加科举候选。","minRank":"zhou"},
+  "relay":{"name":"驿站","description":"部队从这里出发时走得更快。地方消息直接记入邸报。"}
+}

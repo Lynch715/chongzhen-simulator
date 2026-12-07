@@ -1,0 +1,5 @@
+{
+  "id":"korea-war","title":"朝鲜请援","subtitle":"藩国急报",
+  "text":"后金军向朝鲜进兵。可以把出兵议题交给廷议，也可以坐视。",
+  "options":[{"title":"把援朝交廷议","effects":[{"courtAgenda":"relief"}]},{"title":"坐视不援","effects":[{"foreignOrder":"ignoreKorea"}]}]
+}

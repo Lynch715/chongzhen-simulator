@@ -1,0 +1,17 @@
+{
+  "officials": {
+    "shuntian-yin":{"name":"顺天府尹","skill":"capital","city":"jingshi"},
+    "taiyuan-zhifu":{"name":"太原知府","skill":"local","city":"taiyuan"},
+    "yingtian-yin":{"name":"应天府尹","skill":"capital","city":"nanjing"},
+    "hanyuan":{"name":"韩爌","skill":"senior"},
+    "zhouyanru":{"name":"周延儒","skill":"experienced"},
+    "wentiren":{"name":"温体仁","skill":"experienced"},
+    "xuguangqi":{"name":"徐光启","skill":"senior","available":"1632-01-01"},
+    "wangyongguang":{"name":"王永光","skill":"experienced"}
+  },
+  "priorities": {
+    "farm":{"name":"重农","order":["fields","granary","garrisonOffice","relay","walls","academy","taxOffice","canalToll"]},
+    "army":{"name":"重兵","order":["walls","garrisonOffice","towers","arsenal","relay","granary","fields","taxOffice","academy","canalToll"]},
+    "trade":{"name":"重商","order":["canalToll","taxOffice","relay","granary","fields","academy","garrisonOffice","walls"]}
+  }
+}

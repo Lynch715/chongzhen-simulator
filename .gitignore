@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+.venv/
+__pycache__/
+scripts/raw/*
+!scripts/raw/.gitkeep
+.pnpm-store/
+/scripts/preview.png

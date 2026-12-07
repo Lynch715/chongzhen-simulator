@@ -1,0 +1,7 @@
+{
+  "events":{
+    "drought":{"regions":["陕西"],"reliefOption":"发内帑四十万赈济"},
+    "locust":{"regions":["河南","山东"],"reliefOption":"开仓平粜"}
+  },
+  "lateDroughtRegions":["陕西","山西"]
+}

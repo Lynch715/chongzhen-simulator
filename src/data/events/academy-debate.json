@@ -1,0 +1,10 @@
+{
+  "id":"academy-debate",
+  "title":"要不要关闭书院",
+  "subtitle":"地方奏报",
+  "text":"几座书院常议论朝政。有人要求一律关闭，也有人说这样会耽误读书人求学。",
+  "options":[
+    {"title":"保留书院","summary":"各地书院继续办学。","effects":[]},
+    {"title":"关闭书院","summary":"目前已建成的明朝书院全部关闭。","effects":[{"removeBuilding":"academy"}]}
+  ]
+}

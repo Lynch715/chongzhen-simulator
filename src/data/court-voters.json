@@ -1,0 +1,10 @@
+[
+  {"id":"huangliji","name":"黄立极","faction":"oldParty"},
+  {"id":"hanyuan","name":"韩爌","faction":"donglin"},
+  {"id":"zhouyanru","name":"周延儒","faction":"neutral"},
+  {"id":"wentiren","name":"温体仁","faction":"zhejiang"},
+  {"id":"xuguangqi","name":"徐光启","faction":"neutral","available":"1632-01-01"},
+  {"id":"wangyongguang","name":"王永光","faction":"oldParty"},
+  {"id":"shuntian-yin","name":"顺天府尹","faction":"neutral"},
+  {"id":"qianqianyi","name":"钱谦益","faction":"donglin","available":"1628-01-01"}
+]

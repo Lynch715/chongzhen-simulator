@@ -1,0 +1,49 @@
+{
+  "id": "drought",
+  "title": "陕西大旱",
+  "subtitle": "崇祯元年 · 陕西巡抚急奏",
+  "text": "延安、庆阳一带自去岁至今滴雨未降，草根树皮掘食殆尽，饥民相聚为盗。白水王二已杀澄城知县。",
+  "priority": 2,
+  "when": {
+    "dateGte": "1628-03-01"
+  },
+  "options": [
+    {
+      "title": "发内帑四十万赈济",
+      "summary": "内帑 −40万两，民心 +4",
+      "effects": [
+        {
+          "add": {
+            "neitang": -40,
+            "minxin": 4
+          }
+        }
+      ]
+    },
+    {
+      "title": "国用不足，令地方自筹",
+      "summary": "民心 −5；流寇将起",
+      "effects": [
+        {
+          "add": {
+            "minxin": -5
+          }
+        },
+        {
+          "schedule": {
+            "days": 25,
+            "effects": [
+              {
+                "spawnRebels": {
+                  "sol": 5000,
+                  "lo": 111.07,
+                  "la": 39.03
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

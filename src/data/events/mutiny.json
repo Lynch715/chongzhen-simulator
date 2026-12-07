@@ -1,0 +1,88 @@
+{
+  "id": "mutiny",
+  "title": "宁远兵变",
+  "subtitle": "崇祯元年 · 辽东急报",
+  "text": "宁远四营欠饷四月，士卒鼓噪，缚巡抚毕自肃于谯楼，索饷甚急。",
+  "priority": 5,
+  "when": {
+    "all": [
+      {
+        "dateGte": "1628-08-01"
+      },
+      {
+        "any": [
+          {
+            "statGte": {
+              "arrears": 1
+            }
+          },
+          {
+            "statLt": {
+              "taicang": 40
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "options": [
+    {
+      "title": "速拨二十万两补饷",
+      "summary": "太仓 −20万两（不足则动内帑）",
+      "effects": [
+        {
+          "if": {
+            "statGte": {
+              "taicang": 20
+            }
+          },
+          "then": [
+            {
+              "add": {
+                "taicang": -20
+              }
+            }
+          ],
+          "else": [
+            {
+              "add": {
+                "neitang": -20
+              }
+            }
+          ]
+        },
+        {
+          "log": {
+            "text": "饷银到营，兵变平息。",
+            "color": "g"
+          }
+        }
+      ]
+    },
+    {
+      "title": "严令弹压",
+      "summary": "关宁军士气大跌、折兵三千，稳定 −3",
+      "effects": [
+        {
+          "army": {
+            "select": {
+              "name": "关宁军",
+              "side": "ming"
+            },
+            "set": {
+              "mor": 0.25
+            },
+            "add": {
+              "sol": -3000
+            }
+          }
+        },
+        {
+          "add": {
+            "wending": -3
+          }
+        }
+      ]
+    }
+  ]
+}

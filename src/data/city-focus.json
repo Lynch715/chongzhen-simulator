@@ -1,0 +1,6 @@
+{
+  "granary":{"name":"粮仓","description":"粮食产量 +20%"},
+  "military":{"name":"军镇","description":"守军栏 +1、城防 +15、安定 −3"},
+  "trade":{"name":"商埠","description":"税收 +20%"},
+  "culture":{"name":"文枢","description":"科举候选 +1"}
+}

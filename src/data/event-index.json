@@ -1,0 +1,983 @@
+[
+  {
+    "id": "wei",
+    "title": "魏阉当诛否",
+    "subtitle": "天启七年八月 · 信王即位",
+    "text": "天启帝驾崩，信王入继大统。司礼监秉笔太监魏忠贤仍掌东厂，「九千岁」生祠遍天下，阉党布满朝堂。陛下初登大宝，内外皆观望。",
+    "priority": 0,
+    "when": {
+      "dayGte": 1
+    },
+    "options": [
+      {
+        "title": "雷霆查办，籍没其家",
+        "summary": "稳定 −6，威望 +12，太仓 +60万两；东林得势",
+        "effects": [
+          {
+            "add": {
+              "wending": -6,
+              "weiwang": 12,
+              "taicang": 60
+            }
+          },
+          {
+            "setFlag": "donglin"
+          },
+          {
+            "log": {
+              "text": "魏忠贤贬凤阳，自缢于阜城。籍没家产充太仓。",
+              "color": "g"
+            }
+          }
+        ]
+      },
+      {
+        "title": "暂且隐忍，徐徐图之",
+        "summary": "稳定 +4，威望 −4；两月后须再议",
+        "effects": [
+          {
+            "add": {
+              "wending": 4,
+              "weiwang": -4
+            }
+          },
+          {
+            "schedule": {
+              "days": 60,
+              "event": "wei2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wei2",
+    "title": "阉党复炽",
+    "subtitle": "弹章盈案",
+    "text": "言官交章弹劾魏忠贤十大罪，阉党则百般阻挠。再拖下去，皇威扫地。",
+    "priority": 1,
+    "options": [
+      {
+        "title": "下旨查办",
+        "summary": "威望 +6，太仓 +40万两",
+        "effects": [
+          {
+            "add": {
+              "weiwang": 6,
+              "taicang": 40
+            }
+          },
+          {
+            "log": {
+              "text": "魏忠贤伏诛，阉党星散。",
+              "color": "g"
+            }
+          }
+        ]
+      },
+      {
+        "title": "仍旧留用",
+        "summary": "威望 −10，稳定 −6",
+        "effects": [
+          {
+            "add": {
+              "weiwang": -10,
+              "wending": -6
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drought",
+    "title": "陕西大旱",
+    "subtitle": "崇祯元年 · 陕西巡抚急奏",
+    "text": "延安、庆阳一带自去岁至今滴雨未降，草根树皮掘食殆尽，饥民相聚为盗。白水王二已杀澄城知县。",
+    "priority": 2,
+    "when": {
+      "dateGte": "1628-03-01"
+    },
+    "options": [
+      {
+        "title": "发内帑四十万赈济",
+        "summary": "内帑 −40万两，民心 +4",
+        "effects": [
+          {
+            "add": {
+              "neitang": -40,
+              "minxin": 4
+            }
+          }
+        ]
+      },
+      {
+        "title": "国用不足，令地方自筹",
+        "summary": "民心 −5；流寇将起",
+        "effects": [
+          {
+            "add": {
+              "minxin": -5
+            }
+          },
+          {
+            "schedule": {
+              "days": 25,
+              "effects": [
+                {
+                  "spawnRebels": {
+                    "sol": 5000,
+                    "lo": 111.07,
+                    "la": 39.03
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yuan",
+    "title": "平台召对",
+    "subtitle": "崇祯元年 · 平台",
+    "text": "起复兵部尚书袁崇焕入对。袁崇焕奏称：「计五年，全辽可复。」请给事权、钱粮、器械，臣自当之。",
+    "priority": 3,
+    "when": {
+      "dateGte": "1628-05-01"
+    },
+    "options": [
+      {
+        "title": "授督师蓟辽，赐尚方剑",
+        "summary": "袁崇焕统关宁军，关宁士气大振；须于五年内复辽，否则威望大损",
+        "effects": [
+          {
+            "unlockGeneral": "yuanchonghuan"
+          },
+          {
+            "army": {
+              "select": {
+                "name": "关宁军",
+                "side": "ming"
+              },
+              "set": {
+                "gen": "yuanchonghuan",
+                "mor": 1
+              }
+            }
+          },
+          {
+            "setFlag": "pingliao"
+          },
+          {
+            "officerOrder": {
+              "general": "yuanchonghuan",
+              "action": "sword"
+            }
+          },
+          {
+            "add": {
+              "weiwang": 4
+            }
+          },
+          {
+            "log": {
+              "text": "袁崇焕督师蓟辽，许以五年平辽。",
+              "color": "y"
+            }
+          }
+        ]
+      },
+      {
+        "title": "其言过大，仅授一职",
+        "summary": "袁崇焕入武将名录，不立期限",
+        "effects": [
+          {
+            "unlockGeneral": "yuanchonghuan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "keju",
+    "title": "殿试取士",
+    "subtitle": "会试已毕 · 陛下亲策",
+    "text": "贡士三百余人集于奉天殿下，候陛下亲出策问。所问何事，天下士子便向何处用心。",
+    "priority": 4,
+    "civilExam": [
+      "李若星",
+      "史可法",
+      "张国维",
+      "陈子龙",
+      "祁彪佳",
+      "吴甡"
+    ],
+    "dates": [
+      "1628-04-10",
+      "1631-04-10",
+      "1634-04-10",
+      "1637-04-10",
+      "1640-04-10",
+      "1643-04-10"
+    ],
+    "options": [
+      {
+        "title": "问经义纲常",
+        "summary": "稳定 +5",
+        "effects": [
+          {
+            "add": {
+              "wending": 5
+            }
+          }
+        ]
+      },
+      {
+        "title": "问钱谷实务",
+        "summary": "岁入永久 +3%",
+        "effects": [
+          {
+            "addIncomeRate": 0.03
+          }
+        ]
+      },
+      {
+        "title": "问兵事边务",
+        "summary": "选拔通晓兵事的进士，可授军职",
+        "effects": [
+          {
+            "examGeneral": {
+              "names": [
+                "刘之纶",
+                "孙承泽",
+                "杨廷麟",
+                "金声",
+                "卢若腾",
+                "傅宗龙"
+              ],
+              "trait": "新科进士",
+              "min": 3,
+              "max": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mutiny",
+    "title": "宁远兵变",
+    "subtitle": "崇祯元年 · 辽东急报",
+    "text": "宁远四营欠饷四月，士卒鼓噪，缚巡抚毕自肃于谯楼，索饷甚急。",
+    "priority": 5,
+    "when": {
+      "all": [
+        {
+          "dateGte": "1628-08-01"
+        },
+        {
+          "any": [
+            {
+              "statGte": {
+                "arrears": 1
+              }
+            },
+            {
+              "statLt": {
+                "taicang": 40
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "options": [
+      {
+        "title": "速拨二十万两补饷",
+        "summary": "太仓 −20万两（不足则动内帑）",
+        "effects": [
+          {
+            "if": {
+              "statGte": {
+                "taicang": 20
+              }
+            },
+            "then": [
+              {
+                "add": {
+                  "taicang": -20
+                }
+              }
+            ],
+            "else": [
+              {
+                "add": {
+                  "neitang": -20
+                }
+              }
+            ]
+          },
+          {
+            "log": {
+              "text": "饷银到营，兵变平息。",
+              "color": "g"
+            }
+          }
+        ]
+      },
+      {
+        "title": "严令弹压",
+        "summary": "关宁军士气大跌、折兵三千，稳定 −3",
+        "effects": [
+          {
+            "army": {
+              "select": {
+                "name": "关宁军",
+                "side": "ming"
+              },
+              "set": {
+                "mor": 0.25
+              },
+              "add": {
+                "sol": -3000
+              }
+            }
+          },
+          {
+            "add": {
+              "wending": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yizhan",
+    "title": "裁驿站",
+    "subtitle": "崇祯二年 · 给事中刘懋上疏",
+    "text": "天下驿站冗费甚巨，请裁撤以节饷银，岁可省数十万两。然驿卒多秦晋贫民，一旦失业，恐无所归。",
+    "priority": 6,
+    "when": {
+      "dateGte": "1629-02-01"
+    },
+    "options": [
+      {
+        "title": "准奏，裁撤驿站",
+        "summary": "太仓每月 +3万两，民心 −3；陕北恐生变",
+        "effects": [
+          {
+            "setFlag": "yizhan"
+          },
+          {
+            "add": {
+              "minxin": -3
+            }
+          },
+          {
+            "schedule": {
+              "days": 120,
+              "effects": [
+                {
+                  "spawnRebels": {
+                    "sol": 6000,
+                    "lo": 110.18,
+                    "la": 37.75
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "驿站关乎血脉，不裁",
+        "summary": "无变化",
+        "effects": []
+      }
+    ]
+  },
+  {
+    "id": "mao",
+    "title": "双岛之变",
+    "subtitle": "崇祯二年 · 袁崇焕奏",
+    "text": "督师袁崇焕以尚方剑斩东江总兵毛文龙于双岛，列其十二当斩之罪。东江诸将惶惶。",
+    "priority": 7,
+    "when": {
+      "all": [
+        {
+          "dateGte": "1629-07-01"
+        },
+        {
+          "flag": "pingliao"
+        },
+        {
+          "generalActive": "yuanchonghuan"
+        }
+      ]
+    },
+    "options": [
+      {
+        "title": "事已至此，降旨褒奖",
+        "summary": "威望 −3；后金东顾之忧减轻",
+        "effects": [
+          {
+            "add": {
+              "weiwang": -3
+            }
+          },
+          {
+            "setFlag": "maodead"
+          }
+        ]
+      },
+      {
+        "title": "下旨切责督师擅杀",
+        "summary": "稳定 −3，关宁军士气 −0.2",
+        "effects": [
+          {
+            "add": {
+              "wending": -3
+            }
+          },
+          {
+            "army": {
+              "select": {
+                "general": "yuanchonghuan"
+              },
+              "add": {
+                "mor": -0.2
+              },
+              "min": {
+                "mor": 0.05
+              }
+            }
+          },
+          {
+            "setFlag": "maodead"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qin",
+    "title": "石砫勤王",
+    "subtitle": "京畿告急",
+    "text": "虏骑逼近京师，四方勤王兵陆续抵达。石砫宣抚使秦良玉以家财充饷，率白杆兵星夜北上。",
+    "priority": 8,
+    "when": {
+      "enemyNear": {
+        "city": "jingshi",
+        "side": "jin",
+        "radius": 5
+      }
+    },
+    "options": [
+      {
+        "title": "召见秦良玉，赐诗褒之",
+        "summary": "获得秦良玉与白杆兵八千（保定）",
+        "effects": [
+          {
+            "unlockGeneral": "qinliangyu"
+          },
+          {
+            "spawnArmy": {
+              "own": "ming",
+              "name": "白杆兵",
+              "sol": 8000,
+              "q": 0.85,
+              "lo": 115.47,
+              "la": 38.87,
+              "gen": "qinliangyu",
+              "troop": "pike",
+              "mor": 1,
+              "city": "baoding"
+            }
+          },
+          {
+            "log": {
+              "text": "秦良玉率白杆兵抵保定。",
+              "color": "g"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jail",
+    "title": "督师下狱否",
+    "subtitle": "流言四起",
+    "text": "后金兵薄城下，京中流言袁崇焕引敌胁和，又有被俘太监自虏营逃归，言亲闻其事。言官交章请诛。",
+    "priority": 9,
+    "when": {
+      "all": [
+        {
+          "enemyNear": {
+            "city": "jingshi",
+            "side": "jin",
+            "radius": 4
+          }
+        },
+        {
+          "dateGte": "1629-10-01"
+        },
+        {
+          "generalActive": "yuanchonghuan"
+        },
+        {
+          "flag": "pingliao"
+        }
+      ]
+    },
+    "options": [
+      {
+        "title": "逮袁崇焕下诏狱",
+        "summary": "袁崇焕身死；关宁军士气崩溃，祖大寿部恐东走；稳定 +3",
+        "militarySummary": "袁崇焕解职下狱；问罪无实据时，旧部士气和清议下降；稳定 +3",
+        "militaryEffects": [
+          {
+            "officerOrder": {
+              "general": "yuanchonghuan",
+              "action": "jail"
+            }
+          },
+          {
+            "add": {
+              "wending": 3
+            }
+          }
+        ],
+        "effects": [
+          {
+            "army": {
+              "select": {
+                "general": "yuanchonghuan"
+              },
+              "set": {
+                "gen": null,
+                "mor": 0.15
+              }
+            }
+          },
+          {
+            "killGeneral": "yuanchonghuan"
+          },
+          {
+            "army": {
+              "select": {
+                "general": "zudashou"
+              },
+              "set": {
+                "mor": 0.2
+              },
+              "moveTo": "jinzhou"
+            }
+          },
+          {
+            "add": {
+              "wending": 3
+            }
+          },
+          {
+            "log": {
+              "text": "袁崇焕下狱，后磔于西市。关宁军军心大乱。",
+              "color": "w"
+            }
+          }
+        ]
+      },
+      {
+        "title": "朕信督师，流言止于智者",
+        "summary": "稳定 −6，威望 −2",
+        "effects": [
+          {
+            "add": {
+              "wending": -6,
+              "weiwang": -2
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cannon",
+    "title": "红夷大炮",
+    "subtitle": "崇祯三年 · 徐光启奏",
+    "text": "礼部侍郎徐光启请募澳门葡人铳师，仿铸西洋大炮，教练火器营。宁远之捷，即赖此物。",
+    "priority": 10,
+    "when": {
+      "dateGte": "1630-04-01"
+    },
+    "options": [
+      {
+        "title": "拨银三十万两铸炮",
+        "summary": "太仓 −30万两；山海、宁远、锦州、京师城防 +1；诸军精良 +0.04",
+        "effects": [
+          {
+            "add": {
+              "taicang": -30
+            }
+          },
+          {
+            "fortify": {
+              "cities": [
+                "shanhai",
+                "ningyuan",
+                "jinzhou",
+                "jingshi"
+              ],
+              "by": 1
+            }
+          },
+          {
+            "army": {
+              "select": {
+                "side": "ming",
+                "all": true
+              },
+              "add": {
+                "q": 0.04
+              },
+              "max": {
+                "q": 1
+              }
+            }
+          },
+          {
+            "log": {
+              "text": "西洋大炮铸成，分发诸镇。",
+              "color": "g"
+            }
+          }
+        ]
+      },
+      {
+        "title": "国用浩繁，暂缓",
+        "summary": "无变化",
+        "effects": []
+      }
+    ]
+  },
+  {
+    "id": "pingliao",
+    "title": "五年之期",
+    "subtitle": "崇祯六年",
+    "text": "当年平台召对，许以五年复辽。如今期限已至。",
+    "priority": 11,
+    "when": {
+      "all": [
+        {
+          "flag": "pingliao"
+        },
+        {
+          "dateGte": "1633-05-01"
+        }
+      ]
+    },
+    "options": [
+      {
+        "title": "……",
+        "summary": "若沈阳未复：威望 −15",
+        "effects": [
+          {
+            "if": {
+              "not": {
+                "cityOwner": {
+                  "city": "shenyang",
+                  "side": "ming"
+                }
+              }
+            },
+            "then": [
+              {
+                "add": {
+                  "weiwang": -15
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "locust",
+    "title": "蝗灾",
+    "subtitle": "地方奏报",
+    "text": "飞蝗蔽天，所过禾稼一空。",
+    "priority": 12,
+    "monthly": {
+      "chance": 0.08
+    },
+    "options": [
+      {
+        "title": "开仓平粜",
+        "summary": "太仓 −8万两，民心 −1",
+        "effects": [
+          {
+            "add": {
+              "taicang": -8,
+              "minxin": -1
+            }
+          }
+        ]
+      },
+      {
+        "title": "仅令捕蝗",
+        "summary": "民心 −3",
+        "effects": [
+          {
+            "add": {
+              "minxin": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jingying",
+    "title": "京营鼓噪",
+    "subtitle": "兵部急报",
+    "text": "京营兵丁久不得饷，聚于长安门外鼓噪。",
+    "priority": 13,
+    "monthly": {
+      "chance": 0.08,
+      "before": {
+        "statLt": {
+          "taicang": 10
+        }
+      },
+      "after": {
+        "not": {
+          "fired": "jy"
+        }
+      }
+    },
+    "options": [
+      {
+        "title": "发内帑三十万两",
+        "summary": "内帑 −30万两",
+        "effects": [
+          {
+            "add": {
+              "neitang": -30
+            }
+          },
+          {
+            "markFired": "jy"
+          }
+        ]
+      },
+      {
+        "title": "斩首恶示众",
+        "summary": "京营士气 −0.3，稳定 −2",
+        "effects": [
+          {
+            "army": {
+              "select": {
+                "name": "京营",
+                "side": "ming"
+              },
+              "add": {
+                "mor": -0.3
+              },
+              "min": {
+                "mor": 0.1
+              }
+            }
+          },
+          {
+            "add": {
+              "wending": -2
+            }
+          },
+          {
+            "markFired": "jy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shang",
+    "title": "江南商税",
+    "subtitle": "户部议",
+    "text": "有司请于江南重征商税、矿税，以补辽饷之缺。江南士绅多在朝为官，必群起反对。",
+    "priority": 14,
+    "monthly": {
+      "chance": 0.05,
+      "after": {
+        "all": [
+          {
+            "not": {
+              "flag": "shangshui"
+            }
+          },
+          {
+            "not": {
+              "fired": "shang"
+            }
+          }
+        ]
+      }
+    },
+    "options": [
+      {
+        "title": "准征",
+        "summary": "太仓每月 +2万两，稳定 −5",
+        "effects": [
+          {
+            "setFlag": "shangshui"
+          },
+          {
+            "add": {
+              "wending": -5
+            }
+          },
+          {
+            "markFired": "shang"
+          }
+        ]
+      },
+      {
+        "title": "不征",
+        "summary": "无变化",
+        "effects": [
+          {
+            "markFired": "shang"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plague",
+    "title": "京畿大疫",
+    "subtitle": "顺天府奏",
+    "text": "疙瘩瘟自山西传入京畿，十室九空，京营兵丁亦多染疫而死。",
+    "priority": 15,
+    "monthly": {
+      "chance": 0.12,
+      "before": {
+        "dateGte": "1640"
+      }
+    },
+    "options": [
+      {
+        "title": "知道了",
+        "summary": "京师一带部队兵员 −20%，民心 −3",
+        "effects": [
+          {
+            "army": {
+              "select": {
+                "side": "ming",
+                "near": {
+                  "city": "jingshi",
+                  "radius": 4
+                },
+                "all": true
+              },
+              "multiply": {
+                "sol": 0.8
+              }
+            }
+          },
+          {
+            "add": {
+              "minxin": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-debate",
+    "title": "要不要关闭书院",
+    "subtitle": "地方奏报",
+    "text": "几座书院常议论朝政。有人要求一律关闭，也有人说这样会耽误读书人求学。",
+    "options": [
+      {
+        "title": "保留书院",
+        "summary": "各地书院继续办学。",
+        "effects": []
+      },
+      {
+        "title": "关闭书院",
+        "summary": "目前已建成的明朝书院全部关闭。",
+        "effects": [
+          {
+            "removeBuilding": "academy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arms-court",
+    "title": "请廷议边将兵权",
+    "subtitle": "朝议",
+    "text": "在朝政的「廷议」可查看将领与兵权议题，并交在京官员表决。",
+    "options": [
+      {
+        "title": "列入朝议",
+        "effects": []
+      }
+    ]
+  },
+  {
+    "id": "jin-envoy",
+    "title": "后金使者求见",
+    "subtitle": "边关奏报",
+    "text": "后金派使者来谈停战。可到「朝政 · 四夷」议和、拒绝或处置来使。",
+    "options": [
+      {
+        "title": "收下奏报",
+        "effects": []
+      }
+    ]
+  },
+  {
+    "id": "korea-war",
+    "title": "朝鲜请援",
+    "subtitle": "藩国急报",
+    "text": "后金军向朝鲜进兵。可以把出兵议题交给廷议，也可以坐视。",
+    "options": [
+      {
+        "title": "把援朝交廷议",
+        "effects": [
+          {
+            "courtAgenda": "relief"
+          }
+        ]
+      },
+      {
+        "title": "坐视不援",
+        "effects": [
+          {
+            "foreignOrder": "ignoreKorea"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "military-arms",
+    "title": "请议边将兵权",
+    "subtitle": "朝议 · 将领兵权",
+    "text": "有将领统兵逾四万，言官请朝廷留意兵权。军报中可查是哪位将领。",
+    "options": [
+      {
+        "title": "阅知",
+        "effects": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18130f">
+  <title>崇祯模拟</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div id="app">
+    <header id="top">
+      <div class="masthead">
+        <h1>崇祯模拟</h1>
+        <div id="date"></div>
+        <button id="archive-open" class="button--quiet button--compact">案卷</button>
+      </div>
+      <div id="turnbar" aria-label="回合操作"></div>
+      <dl id="res" aria-label="国势"></dl>
+    </header>
+    <main id="main">
+      <aside class="panel" id="left" aria-label="朝政与军队">
+        <nav class="tabs" id="tabs" aria-label="案簿"></nav>
+        <div id="orders"></div>
+        <div id="tabc"></div>
+      </aside>
+      <section id="mapwrap" aria-label="舆图">
+        <div id="map"></div>
+        <div class="map-tools">
+          <details name="map-tools">
+            <summary class="button--compact">操作</summary>
+            <p class="map-popover">选军后点目标查验路线，再次点按下令。鼠标右键或拖军可直接拟令，<kbd>Shift</kbd> 多选。拖动舆图平移，滚轮或双指缩放。<kbd>Enter</kbd> 结束本周。</p>
+          </details>
+          <details name="map-tools">
+            <summary class="button--compact">图例</summary>
+            <div class="map-popover map-key">
+              <ul class="map-legend" id="map-legend"></ul>
+              <button id="borders" class="button--compact" aria-pressed="true">疆域着色</button>
+            </div>
+          </details>
+          <div class="supply-tools">
+            <button id="supply-layer" class="button--compact" aria-pressed="false" aria-controls="supply-key">补给图层</button>
+            <ul id="supply-key" class="map-popover map-legend supply-key" aria-label="补给图例" hidden>
+              <li><i class="legend-swatch supply-fed" aria-hidden="true"></i>有补给</li>
+              <li><i class="legend-swatch supply-edge" aria-hidden="true"></i>接近上限</li>
+              <li><i class="legend-swatch supply-short" aria-hidden="true"></i>断粮部队</li>
+            </ul>
+          </div>
+        </div>
+        <p id="hint" class="map-error" role="alert" hidden></p>
+        <div id="zoom" aria-label="舆图操作">
+          <button class="button--icon" id="zin" aria-label="放大" title="放大">＋</button>
+          <button class="button--icon" id="zout" aria-label="缩小" title="缩小">−</button>
+          <button class="button--icon button--home" id="zhome" aria-label="回京师" title="回京师">京</button>
+        </div>
+        <div id="hover" hidden></div>
+        <details class="overview">
+          <summary class="button--compact">全图</summary>
+          <div class="overview-body">
+            <canvas id="overview-canvas" width="320" height="208" aria-hidden="true"></canvas>
+            <button id="fit-map" class="button--quiet button--compact">全图居中</button>
+          </div>
+        </details>
+        <div id="map-selection" hidden></div>
+        <div id="march-preview" hidden></div>
+        <div id="playback" hidden></div>
+      </section>
+      <aside class="panel" id="right" aria-label="军情与邸报">
+        <section aria-labelledby="intelligence-title">
+          <h2 id="intelligence-title" class="panel-title">军情</h2>
+          <div id="sel"></div>
+        </section>
+        <section class="dispatch" aria-labelledby="dispatch-title">
+          <h2 id="dispatch-title" class="panel-title">邸报</h2>
+          <nav id="dispatch-filters" class="row" aria-label="邸报筛选">
+            <button class="button--compact" data-dispatch="all" aria-pressed="true">全部</button>
+            <button class="button--compact" data-dispatch="warning" aria-pressed="false">警讯</button>
+            <button class="button--compact" data-dispatch="weekly" aria-pressed="false">周报</button>
+            <button class="button--compact" data-dispatch="city" aria-pressed="false">城务</button>
+            <button class="button--compact" data-dispatch="supply" aria-pressed="false">补给</button>
+            <button class="button--compact" data-dispatch="officer" aria-pressed="false">武将</button>
+            <button class="button--compact" data-dispatch="court" aria-pressed="false">廷议</button>
+            <button class="button--compact" data-dispatch="diplomacy" aria-pressed="false">四夷</button>
+          </nav>
+          <div id="log"></div>
+        </section>
+      </aside>
+    </main>
+    <nav id="mobile-nav" aria-label="手机案面">
+      <button data-panel="map" aria-pressed="true">舆图</button>
+      <button data-panel="left" aria-controls="left" aria-pressed="false">案簿</button>
+      <button data-panel="right" aria-controls="right" aria-pressed="false">军情</button>
+      <button data-panel="dispatch" aria-controls="right" aria-pressed="false">邸报</button>
+    </nav>
+  </div>
+  <input type="file" id="archive-file" accept=".json,application/json" hidden>
+  <div id="modal"><div class="zou" id="zou" role="dialog" aria-modal="true" aria-labelledby="zou-title"></div></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

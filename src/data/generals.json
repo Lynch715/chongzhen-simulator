@@ -1,0 +1,245 @@
+[
+  {
+    "id": "zhuchunchen",
+    "n": "朱纯臣",
+    "a": 1,
+    "d": 2,
+    "side": "ming",
+    "tr": "京营勋贵",
+    "av": 0
+  },
+  {
+    "id": "wangzhichen",
+    "n": "王之臣",
+    "a": 2,
+    "d": 3,
+    "side": "ming",
+    "tr": "督师",
+    "av": 0
+  },
+  {
+    "id": "zudashou",
+    "n": "祖大寿",
+    "a": 4,
+    "d": 5,
+    "side": "ming",
+    "tr": "关宁",
+    "av": 0
+  },
+  {
+    "id": "mangui",
+    "n": "满桂",
+    "a": 5,
+    "d": 3,
+    "side": "ming",
+    "tr": "骁将",
+    "av": 0
+  },
+  {
+    "id": "zhaoshuaijiao",
+    "n": "赵率教",
+    "a": 4,
+    "d": 4,
+    "side": "ming",
+    "tr": "",
+    "av": 0
+  },
+  {
+    "id": "houshilu",
+    "n": "侯世禄",
+    "a": 3,
+    "d": 3,
+    "side": "ming",
+    "tr": "",
+    "av": 0
+  },
+  {
+    "id": "qujiazhen",
+    "n": "渠家祯",
+    "a": 2,
+    "d": 3,
+    "side": "ming",
+    "tr": "",
+    "av": 0
+  },
+  {
+    "id": "duwenhuan",
+    "n": "杜文焕",
+    "a": 3,
+    "d": 3,
+    "side": "ming",
+    "tr": "",
+    "av": 0
+  },
+  {
+    "id": "sunchengzong",
+    "n": "孙承宗",
+    "a": 3,
+    "d": 7,
+    "side": "ming",
+    "tr": "帝师·善守",
+    "av": 0
+  },
+  {
+    "id": "yuanchonghuan",
+    "n": "袁崇焕",
+    "a": 4,
+    "d": 7,
+    "side": "ming",
+    "tr": "凭坚城用大炮",
+    "av": -1
+  },
+  {
+    "id": "qinliangyu",
+    "n": "秦良玉",
+    "a": 6,
+    "d": 5,
+    "side": "ming",
+    "tr": "白杆兵",
+    "av": -1
+  },
+  {
+    "id": "luxiangsheng",
+    "n": "卢象升",
+    "a": 7,
+    "d": 5,
+    "side": "ming",
+    "tr": "天雄军",
+    "av": "1629-11-01"
+  },
+  {
+    "id": "hongchengchou",
+    "n": "洪承畴",
+    "a": 5,
+    "d": 6,
+    "side": "ming",
+    "tr": "三边总督",
+    "av": "1629-06-01"
+  },
+  {
+    "id": "caowenzhao",
+    "n": "曹文诏",
+    "a": 7,
+    "d": 4,
+    "side": "ming",
+    "tr": "骁勇",
+    "av": "1630-03-01"
+  },
+  {
+    "id": "sunyuanhua",
+    "n": "孙元化",
+    "a": 3,
+    "d": 5,
+    "side": "ming",
+    "tr": "西洋火器",
+    "av": "1630-05-01"
+  },
+  {
+    "id": "zuoliangyu",
+    "n": "左良玉",
+    "a": 5,
+    "d": 3,
+    "side": "ming",
+    "tr": "骄兵",
+    "av": "1632-01-01"
+  },
+  {
+    "id": "sunchuanting",
+    "n": "孙传庭",
+    "a": 6,
+    "d": 6,
+    "side": "ming",
+    "tr": "秦兵",
+    "av": "1636-01-01"
+  },
+  {
+    "id": "hongtaiji",
+    "n": "皇太极",
+    "a": 6,
+    "d": 6,
+    "side": "jin",
+    "tr": "天聪汗",
+    "av": 0
+  },
+  {
+    "id": "daishan",
+    "n": "代善",
+    "a": 5,
+    "d": 5,
+    "side": "jin",
+    "tr": "大贝勒",
+    "av": 0
+  },
+  {
+    "id": "amin",
+    "n": "阿敏",
+    "a": 5,
+    "d": 3,
+    "side": "jin",
+    "tr": "二贝勒",
+    "av": 0
+  },
+  {
+    "id": "manggultai",
+    "n": "莽古尔泰",
+    "a": 5,
+    "d": 3,
+    "side": "jin",
+    "tr": "三贝勒",
+    "av": 0
+  },
+  {
+    "id": "yoto",
+    "n": "岳托",
+    "a": 4,
+    "d": 4,
+    "side": "jin",
+    "tr": "",
+    "av": 0
+  },
+  {
+    "id": "wangjiayin",
+    "n": "王嘉胤",
+    "a": 3,
+    "d": 2,
+    "side": "liu",
+    "tr": "",
+    "av": 0
+  },
+  {
+    "id": "gaoyingxiang",
+    "n": "高迎祥",
+    "a": 5,
+    "d": 3,
+    "side": "liu",
+    "tr": "闯王",
+    "av": 0
+  },
+  {
+    "id": "lizicheng",
+    "n": "李自成",
+    "a": 6,
+    "d": 4,
+    "side": "liu",
+    "tr": "闯将",
+    "av": 0
+  },
+  {
+    "id": "zhangxianzhong",
+    "n": "张献忠",
+    "a": 6,
+    "d": 3,
+    "side": "liu",
+    "tr": "八大王",
+    "av": 0
+  },
+  {
+    "id": "luorucai",
+    "n": "罗汝才",
+    "a": 4,
+    "d": 3,
+    "side": "liu",
+    "tr": "曹操",
+    "av": 0
+  }
+]

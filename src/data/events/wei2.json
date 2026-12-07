@@ -1,0 +1,39 @@
+{
+  "id": "wei2",
+  "title": "阉党复炽",
+  "subtitle": "弹章盈案",
+  "text": "言官交章弹劾魏忠贤十大罪，阉党则百般阻挠。再拖下去，皇威扫地。",
+  "priority": 1,
+  "options": [
+    {
+      "title": "下旨查办",
+      "summary": "威望 +6，太仓 +40万两",
+      "effects": [
+        {
+          "add": {
+            "weiwang": 6,
+            "taicang": 40
+          }
+        },
+        {
+          "log": {
+            "text": "魏忠贤伏诛，阉党星散。",
+            "color": "g"
+          }
+        }
+      ]
+    },
+    {
+      "title": "仍旧留用",
+      "summary": "威望 −10，稳定 −6",
+      "effects": [
+        {
+          "add": {
+            "weiwang": -10,
+            "wending": -6
+          }
+        }
+      ]
+    }
+  ]
+}

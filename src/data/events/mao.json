@@ -1,0 +1,63 @@
+{
+  "id": "mao",
+  "title": "双岛之变",
+  "subtitle": "崇祯二年 · 袁崇焕奏",
+  "text": "督师袁崇焕以尚方剑斩东江总兵毛文龙于双岛，列其十二当斩之罪。东江诸将惶惶。",
+  "priority": 7,
+  "when": {
+    "all": [
+      {
+        "dateGte": "1629-07-01"
+      },
+      {
+        "flag": "pingliao"
+      },
+      {
+        "generalActive": "yuanchonghuan"
+      }
+    ]
+  },
+  "options": [
+    {
+      "title": "事已至此，降旨褒奖",
+      "summary": "威望 −3；后金东顾之忧减轻",
+      "effects": [
+        {
+          "add": {
+            "weiwang": -3
+          }
+        },
+        {
+          "setFlag": "maodead"
+        }
+      ]
+    },
+    {
+      "title": "下旨切责督师擅杀",
+      "summary": "稳定 −3，关宁军士气 −0.2",
+      "effects": [
+        {
+          "add": {
+            "wending": -3
+          }
+        },
+        {
+          "army": {
+            "select": {
+              "general": "yuanchonghuan"
+            },
+            "add": {
+              "mor": -0.2
+            },
+            "min": {
+              "mor": 0.05
+            }
+          }
+        },
+        {
+          "setFlag": "maodead"
+        }
+      ]
+    }
+  ]
+}

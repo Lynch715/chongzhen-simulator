@@ -1,0 +1,16 @@
+{
+  "regular":{"name":"营兵","group":"infantry","payroll":1,"recruit":{"condition":"any"}},
+  "guard":{"name":"卫所兵","group":"infantry","payroll":0.4,"recruit":{"condition":"building","value":"garrisonOffice"}},
+  "borderHorse":{"name":"边军骑兵","group":"horse","payroll":1.4,"recruit":{"condition":"tag","value":"frontier"}},
+  "guanning":{"name":"关宁铁骑","group":"horse","payroll":2.2,"recruit":{"condition":"liaodong"}},
+  "retinue":{"name":"家丁","group":"horse","payroll":3.0,"recruit":{"condition":"retinue"}},
+  "wagon":{"name":"车营","group":"wagon","payroll":1.3,"recruit":{"condition":"policy","value":"cheying","label":"车营法"}},
+  "firearm":{"name":"火器营","group":"firearm","payroll":1.3,"recruit":{"condition":"building","value":"arsenal"}},
+  "pike":{"name":"白杆兵","group":"infantry","payroll":1.1,"recruit":{"condition":"qin"}},
+  "zhejiang":{"name":"戚家军遗法","group":"infantry","payroll":1.3,"recruit":{"condition":"policy","value":"muzhebing","label":"募浙兵"}},
+  "bannerHorse":{"name":"八旗骑兵","group":"horse"},
+  "bannerFoot":{"name":"八旗步甲","group":"infantry"},
+  "han":{"name":"汉军","group":"infantry"},
+  "refugee":{"name":"饥民","group":"infantry"},
+  "rebelCore":{"name":"老营","group":"infantry"}
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "own": "ming",
+    "name": "京营",
+    "sol": 60000,
+    "q": 0.42,
+    "lo": 116.4,
+    "la": 39.9,
+    "gen": "zhuchunchen",
+    "city": "jingshi"
+  },
+  {
+    "own": "ming",
+    "name": "关宁军",
+    "sol": 40000,
+    "q": 0.85,
+    "lo": 120.75,
+    "la": 40.62,
+    "gen": "wangzhichen",
+    "city": "ningyuan"
+  },
+  {
+    "own": "ming",
+    "name": "锦州军",
+    "sol": 20000,
+    "q": 0.8,
+    "lo": 121.12,
+    "la": 41.12,
+    "gen": "zudashou",
+    "city": "jinzhou"
+  },
+  {
+    "own": "ming",
+    "name": "山海军",
+    "sol": 25000,
+    "q": 0.7,
+    "lo": 119.75,
+    "la": 40,
+    "gen": "mangui",
+    "city": "shanhai"
+  },
+  {
+    "own": "ming",
+    "name": "蓟镇军",
+    "sol": 20000,
+    "q": 0.55,
+    "lo": 117.4,
+    "la": 40.05,
+    "gen": "zhaoshuaijiao",
+    "city": "jizhou"
+  },
+  {
+    "own": "ming",
+    "name": "宣府军",
+    "sol": 20000,
+    "q": 0.55,
+    "lo": 115.05,
+    "la": 40.6,
+    "gen": "houshilu",
+    "city": "xuanfu"
+  },
+  {
+    "own": "ming",
+    "name": "大同军",
+    "sol": 20000,
+    "q": 0.55,
+    "lo": 113.3,
+    "la": 40.09,
+    "gen": "qujiazhen",
+    "city": "datong"
+  },
+  {
+    "own": "ming",
+    "name": "山西军",
+    "sol": 10000,
+    "q": 0.45,
+    "lo": 112.55,
+    "la": 37.87,
+    "gen": null,
+    "city": "taiyuan"
+  },
+  {
+    "own": "ming",
+    "name": "延绥军",
+    "sol": 15000,
+    "q": 0.55,
+    "lo": 109.73,
+    "la": 38.28,
+    "gen": "duwenhuan",
+    "city": "yulin"
+  },
+  {
+    "own": "ming",
+    "name": "登莱军",
+    "sol": 10000,
+    "q": 0.5,
+    "lo": 120.75,
+    "la": 37.8,
+    "gen": null,
+    "city": "dengzhou"
+  },
+  {
+    "own": "ming",
+    "name": "河南军",
+    "sol": 8000,
+    "q": 0.4,
+    "lo": 114.35,
+    "la": 34.8,
+    "gen": null,
+    "city": "kaifeng"
+  },
+  {
+    "own": "ming",
+    "name": "陕西军",
+    "sol": 10000,
+    "q": 0.45,
+    "lo": 108.94,
+    "la": 34.27,
+    "gen": null,
+    "city": "xian"
+  },
+  {
+    "own": "jin",
+    "name": "两黄旗",
+    "sol": 30000,
+    "q": 1,
+    "lo": 123.43,
+    "la": 41.8,
+    "gen": "hongtaiji",
+    "city": "shenyang"
+  },
+  {
+    "own": "jin",
+    "name": "两红旗",
+    "sol": 22000,
+    "q": 0.95,
+    "lo": 123.17,
+    "la": 41.27,
+    "gen": "daishan",
+    "city": "liaoyang"
+  },
+  {
+    "own": "jin",
+    "name": "镶蓝旗",
+    "sol": 15000,
+    "q": 0.95,
+    "lo": 122.74,
+    "la": 40.88,
+    "gen": "amin",
+    "city": "haizhou"
+  },
+  {
+    "own": "jin",
+    "name": "正蓝旗",
+    "sol": 15000,
+    "q": 0.95,
+    "lo": 121.8,
+    "la": 41.6,
+    "gen": "manggultai",
+    "city": "guangning"
+  },
+  {
+    "own": "jin",
+    "name": "两白旗",
+    "sol": 15000,
+    "q": 0.9,
+    "lo": 123.9,
+    "la": 41.88,
+    "gen": "yoto",
+    "city": "fushun"
+  }
+]
