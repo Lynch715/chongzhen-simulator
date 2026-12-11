@@ -76,6 +76,8 @@
           <p>今后游戏的更新与发布都在 <a href="https://dadadagame.com/" target="_blank" rel="noopener noreferrer">dadadagame.com</a>。</p>
           <p>感谢老玩家一直以来的支持。在我的闲鱼或小红书店铺购买的玩家，可凭当时的订单号补领《<span id="game-name"></span>》，成功后还会随机获赠另一款游戏的一次性兑换码。
             <strong class="notice-warning">其他店铺购买的订单无法领取兑换码</strong>。</p>
+          <p>拿到兑换码后，请到 dadadagame.com <strong class="notice-warning">注册账号并兑换游戏</strong>，再从「我的游戏」进入游戏。
+            首页有具体教程、将网站添加到桌面的指引和 Android APK 下载链接。</p>
           <p class="contact">本人的游戏只在闲鱼【模拟游戏大全】和小红书【模拟游戏大全】发售。<br>交流QQ群：<strong>564813323</strong>。</p>
           <p class="timer" id="lock-countdown"><strong class="notice-warning">距原 Pages 游戏链接停止游玩还有 <time></time>。</strong>
             倒计时结束后，仍可通过本公告补领游戏和导出存档。</p>
