@@ -8,14 +8,7 @@
 
   const elementId = 'dadadagame-player-notice';
   if (document.getElementById(elementId)) return;
-  const storageKey = `dadadagame:player-notice:2026-12-campaign:${campaign.gameId}:dismissed`;
   let dismissedForVisit = false;
-  let dismissed = false;
-  try {
-    dismissed = localStorage.getItem(storageKey) === 'yes';
-  } catch {
-    // Temporary dismissal still works if storage is unavailable.
-  }
   let timer;
   let notice;
 
@@ -53,6 +46,7 @@
         a { color: #176450; font-weight: 650; text-underline-offset: 0.18em; overflow-wrap: anywhere; }
         .contact { padding: 0.66rem 0.8rem; background: #eef3ec; border-radius: 0.55rem; }
         .timer, #save-status { color: #46564d; font-size: 0.9rem; }
+        .notice-warning { color: #a32920; font-weight: 700; }
         time { font-variant-numeric: tabular-nums; white-space: nowrap; }
         .actions, footer { display: flex; flex-wrap: wrap; gap: 0.5rem; }
         footer { justify-content: flex-end; margin-block-start: 0.9rem; }
@@ -80,17 +74,18 @@
         <article>
           <h2 id="notice-title" tabindex="-1" autofocus>游戏发布与老玩家补领公告</h2>
           <p>今后游戏的更新与发布都在 <a href="https://dadadagame.com/" target="_blank" rel="noopener noreferrer">dadadagame.com</a>。</p>
-          <p>感谢老玩家一直以来的支持。在我的闲鱼或小红书店铺购买的玩家，可凭当时的订单号补领《<span id="game-name"></span>》，成功后还会随机获赠另一款游戏的一次性兑换码。其他店铺购买的订单无法领取兑换码。</p>
+          <p>感谢老玩家一直以来的支持。在我的闲鱼或小红书店铺购买的玩家，可凭当时的订单号补领《<span id="game-name"></span>》，成功后还会随机获赠另一款游戏的一次性兑换码。
+            <strong class="notice-warning">其他店铺购买的订单无法领取兑换码</strong>。</p>
           <p class="contact">本人的游戏只在闲鱼【模拟游戏大全】和小红书【模拟游戏大全】发售。<br>交流QQ群：<strong>564813323</strong>。</p>
-          <p class="timer" id="lock-countdown">距原 Pages 游戏链接停止游玩还有 <time></time>。倒计时结束后，仍可通过本公告补领游戏和导出存档。</p>
-          <p class="timer" id="locked-notice" hidden>原 Pages 游戏链接已停止游玩。你仍可补领游戏和导出本机存档。</p>
+          <p class="timer" id="lock-countdown"><strong class="notice-warning">距原 Pages 游戏链接停止游玩还有 <time></time>。</strong>
+            倒计时结束后，仍可通过本公告补领游戏和导出存档。</p>
+          <p class="timer" id="locked-notice" hidden><strong class="notice-warning">原 Pages 游戏链接已停止游玩</strong>。你仍可补领游戏和导出本机存档。</p>
           <div class="actions">
             <a class="claim-link" id="legacy-claim-link" target="_blank" rel="noopener noreferrer">老玩家补领</a>
             <button type="button" id="notice-save-export" aria-describedby="save-status">导出存档</button>
           </div>
           <p id="save-status" role="status" hidden></p>
           <footer>
-            <button type="button" value="dismiss">倒计时结束前不再弹出</button>
             <button type="button" value="close">知道了</button>
           </footer>
         </article>
@@ -111,13 +106,12 @@
     }
     dialog.addEventListener('cancel', event => {
       event.preventDefault();
-      dismiss(false);
+      dismissVisit();
     });
     dialog.addEventListener('close', () => {
       if (Date.now() >= lockAt) updateNotice();
     });
-    shadow.querySelector('[value="close"]').addEventListener('click', () => dismiss(false));
-    shadow.querySelector('[value="dismiss"]').addEventListener('click', () => dismiss(true));
+    shadow.querySelector('[value="close"]').addEventListener('click', dismissVisit);
     exportButton.addEventListener('click', async () => {
       exportButton.disabled = true;
       status.hidden = false;
@@ -133,20 +127,12 @@
     return { host, shadow, dialog, footer, countdown, time, locked };
   }
 
-  function dismiss(permanently) {
+  function dismissVisit() {
     if (Date.now() >= lockAt) {
       updateNotice();
       return;
     }
     dismissedForVisit = true;
-    if (permanently) {
-      dismissed = true;
-      try {
-        localStorage.setItem(storageKey, 'yes');
-      } catch {
-        // This visit can still be dismissed.
-      }
-    }
     if (notice.dialog.open) {
       if (notice.host.hasAttribute('data-fallback')) notice.dialog.removeAttribute('open');
       else notice.dialog.close();
@@ -166,7 +152,7 @@
     clearTimeout(timer);
     const remaining = lockAt - Date.now();
     const locked = remaining <= 0;
-    if (!locked && (dismissed || dismissedForVisit)) {
+    if (!locked && dismissedForVisit) {
       timer = setTimeout(updateNotice, Math.min(remaining, 60_000));
       return;
     }
@@ -417,7 +403,10 @@
 
   function start() {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) updateNotice(); });
-    window.addEventListener('pageshow', updateNotice);
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) dismissedForVisit = false;
+      updateNotice();
+    });
     updateNotice();
   }
 
