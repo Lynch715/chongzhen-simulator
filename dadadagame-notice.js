@@ -21,7 +21,7 @@
         [hidden] { display: none !important; }
         dialog {
           box-sizing: border-box;
-          width: min(35rem, calc(100% - 1.5rem));
+          width: min(38rem, calc(100% - 1.5rem));
           max-width: none;
           max-height: calc(100% - 1.5rem);
           max-height: calc(100dvh - 1.5rem - env(safe-area-inset-top) - env(safe-area-inset-bottom));
@@ -40,13 +40,18 @@
         dialog::backdrop { background: #0c211dd1; }
         :host([data-fallback]) { position: fixed; inset: 0; z-index: 2147483647; display: grid; place-items: center; background: #0c211dd1; }
         :host([data-fallback]) dialog[open] { position: relative; display: block; }
-        article { padding: clamp(1rem, 4.5vw, 1.65rem); border-top: 0.3rem solid #2b6253; }
+        article { padding: clamp(1rem, 4.5vw, 1.65rem); padding-bottom: 0; border-top: 0.3rem solid #2b6253; }
+        .signature { text-align: right; color: #164638; }
+        .gift { color: #164638; }
+        .dock { position: sticky; bottom: 0; background: #fffdf8; border-top: 1px solid #d9e0d9; padding: 0.8rem clamp(1rem, 4.5vw, 1.65rem); }
+        .actions > * { flex: 1 1 7rem; }
+        #save-status { margin-bottom: 0; overflow-wrap: anywhere; }
+        @media (max-height: 23rem) { .dock { position: static; } }
         h2 { margin: 0 0 0.85rem; color: #164638; font-size: 1.45rem; line-height: 1.3; }
         p { margin: 0.7rem 0; }
         a { color: #176450; font-weight: 650; text-underline-offset: 0.18em; overflow-wrap: anywhere; }
-        .contact { padding: 0.66rem 0.8rem; background: #eef3ec; border-radius: 0.55rem; }
-        .timer, #save-status { color: #46564d; font-size: 0.9rem; }
-        .notice-warning { color: #a32920; font-weight: 700; }
+        .contact { font-size: 0.94rem; padding: 0.66rem 0.8rem; background: #eef3ec; border-radius: 0.55rem; }
+        #save-status { color: #46564d; font-size: 0.9rem; }
         time { font-variant-numeric: tabular-nums; white-space: nowrap; }
         .actions, footer { display: flex; flex-wrap: wrap; gap: 0.5rem; }
         footer { justify-content: flex-end; margin-block-start: 0.9rem; }
@@ -67,21 +72,27 @@
         }
         .claim-link { background: #2b6253; color: #fff; text-decoration: none; }
         button:disabled { opacity: 0.65; cursor: wait; }
-        :focus-visible { outline: 3px solid #9d581d; outline-offset: 3px; }
-        @media (max-width: 360px) { .actions > * { flex: 1 1 auto; } }
+        a:focus-visible, button:focus-visible { outline: 3px solid #9d581d; outline-offset: 3px; }
+        @media (max-width: 360px) { .actions > * { padding-inline: 0.3rem; } }
       </style>
       <dialog lang="zh-CN" aria-labelledby="notice-title">
         <article>
-          <h2 id="notice-title" tabindex="-1" autofocus>游戏发布与老玩家补领公告</h2>
-          <p>今后游戏的更新与发布都在 <a href="https://dadadagame.com/" target="_blank" rel="noopener noreferrer">dadadagame.com</a>。</p>
-          <p>感谢老玩家一直以来的支持。在我的闲鱼或小红书店铺购买的玩家，可凭当时的订单号补领《<span id="game-name"></span>》，成功后还会随机获赠另一款游戏的一次性兑换码。
-            <strong class="notice-warning">其他店铺购买的订单无法领取兑换码</strong>。</p>
-          <p>拿到兑换码后，请到 dadadagame.com <strong class="notice-warning">注册账号并兑换游戏</strong>，再从「我的游戏」进入游戏。
-            首页有具体教程、将网站添加到桌面的指引和 Android APK 下载链接。</p>
-          <p class="contact">本人的游戏只在闲鱼【模拟游戏大全】和小红书【模拟游戏大全】发售。<br>交流QQ群：<strong>564813323</strong>。</p>
-          <p class="timer" id="lock-countdown"><strong class="notice-warning">距原 Pages 游戏链接停止游玩还有 <time></time>。</strong>
-            倒计时结束后，仍可通过本公告补领游戏和导出存档。</p>
-          <p class="timer" id="locked-notice" hidden><strong class="notice-warning">原 Pages 游戏链接已停止游玩</strong>。你仍可补领游戏和导出本机存档。</p>
+          <h2 id="notice-title" tabindex="-1" autofocus>致老玩家的一封信</h2>
+          <p>首先，衷心感谢大家一直以来对我和我的游戏的支持。</p>
+          <p>由于游戏发布和维护方式的调整，今后所有游戏的更新与发布都将统一在
+            <a href="https://dadadagame.com/" target="_blank" rel="noopener noreferrer">dadadagame.com</a> 进行。<span
+            id="lock-countdown">原有的游戏链接将在 <time></time> 后停止提供游玩服务。</span><span
+            id="locked-notice" hidden>原有的游戏链接已停止提供游玩服务。</span></p>
+          <p>我知道，这次调整给大家带来了额外的麻烦。原本可以直接打开的游戏，现在需要重新注册、补领和迁移存档，确实影响了大家的游玩体验。对此，我深表歉意，也恳请大家能够谅解。</p>
+          <p>凡是在我的闲鱼或小红书店铺购买过《<span id="game-name"></span>》的老玩家，均可凭原订单号免费补领游戏，无需重复购买。</p>
+          <p class="gift"><strong>为了表达歉意，补领成功后，我还将额外赠送大家一款模拟经营游戏，作为一点小小的心意。</strong></p>
+          <p>补领后，请前往 <a href="https://dadadagame.com/" target="_blank" rel="noopener noreferrer">dadadagame.com</a>
+            注册账号并兑换游戏，之后即可从「我的游戏」进入。网站首页提供了详细的操作教程、添加到手机桌面的指引及安卓安装包下载。</p>
+          <p>再次感谢大家的理解与包容。作为一名独立游戏开发者，我会继续努力，把游戏做得更好，不辜负大家的支持。</p>
+          <p class="signature">—— 大大大老师</p>
+          <p class="contact"><strong>官方发售渠道</strong><br>闲鱼、小红书【模拟游戏大全】<br>其他店铺购买的订单暂无法补领。<br>玩家交流QQ群　<strong>564813323</strong></p>
+        </article>
+        <div class="dock">
           <div class="actions">
             <a class="claim-link" id="legacy-claim-link" target="_blank" rel="noopener noreferrer">老玩家补领</a>
             <button type="button" id="notice-save-export" aria-describedby="save-status">导出存档</button>
@@ -90,7 +101,7 @@
           <footer>
             <button type="button" value="close">知道了</button>
           </footer>
-        </article>
+        </div>
       </dialog>`;
 
     shadow.getElementById('game-name').textContent = campaign.gameName;
